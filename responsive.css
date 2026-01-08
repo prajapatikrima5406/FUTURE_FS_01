@@ -1,0 +1,178 @@
+@media (max-width: 1050px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 17vh;
+        right: 0;
+        width: 100%;
+        background: #fff;
+        display: none;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 1.5rem 0;
+    }
+
+    .nav-links li {
+        margin: 1rem 0;
+    }
+
+    .nav-links.active {
+        display: block;
+    }
+}
+
+@media (max-width: 1050px) {
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .name {
+        font-size: 1.5rem;
+        color: black;
+    }
+
+    section {
+        text-align: center;
+        margin-top: 3rem;
+        margin-bottom: 13.5rem;
+    }
+
+    .info {
+        flex-direction: column;
+    }
+
+    .image img {
+        height: 197px;
+        width: 197px;
+        margin: 0 0;
+    }
+
+    .info-name p {
+        font-size: 2rem;
+        font-weight: 600;
+    }
+
+    .intro {
+        margin-top: 2rem;
+    }
+
+    .role p {
+        font-size: 1.25rem;
+    }
+
+    .about {
+        flex-direction: column;
+        margin-top: 0.5rem;
+    }
+
+    .bw-img {
+        display: flex;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .bw-img img {
+        width: 198px;
+        height: 198px;
+        display: none;
+    }
+
+    .know {
+        font-weight: 400;
+    }
+
+    .about-box {
+        margin-top: 0;
+        gap: 1rem;
+    }
+
+    .about-me {
+        font-size: 2rem;
+    }
+
+    .experience {
+        width: 33vw;
+        text-align: center;
+        align-items: unset;
+        height: 206px;
+    }
+
+    .edu {
+        width: 32vw;
+        text-align: center;
+        margin: 0;
+        height: 200px;
+    }
+
+    .about-content {
+        margin: 0;
+        margin-top: 2rem;
+    }
+
+    .summary p {
+        font-size: 0.9rem;
+        word-spacing: 4px;
+    }
+
+    .skills {
+        flex-direction: column;
+    }
+
+    .skills-grid {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .skills-container {
+        width: 70vw;
+        margin: 1rem 0;
+    }
+
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .pro-card {
+        width: 77vw;
+    }
+
+    .mar-right {
+        margin-right: 0;
+    }
+
+    .contact-box {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        gap: 0rem;
+    }
+
+    .nav-links-footer {
+        align-items: center;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .nav-links-footer ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .nav-links-footer li {
+        margin: 0;
+        font-size: 1.3rem;
+    }
+}
+
+/* Just to check new repo of vercel*/
